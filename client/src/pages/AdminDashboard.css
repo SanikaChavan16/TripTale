@@ -1,0 +1,57 @@
+.admin-dashboard {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff7f0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.announcement-form input,
+.announcement-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.announcement-form button {
+  padding: 12px 20px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.announcement-form button:hover {
+  background-color: #e64a19;
+}
+
+.announcement-list {
+  margin-top: 30px;
+}
+
+.announcement-card {
+  background-color: #fff;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-left: 4px solid #ff7f50;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+
+.announcement-card h4 {
+  margin: 0 0 5px;
+}
+
+.announcement-card p {
+  margin: 0 0 8px;
+}
+
+.announcement-card small {
+  color: #777;
+}
